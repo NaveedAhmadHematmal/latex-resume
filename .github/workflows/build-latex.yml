@@ -1,5 +1,5 @@
 
-name: Build and Publish LaTeX Projects
+name: Build and Publish LaTeX Resume and Cover-letter
 
 on:
   push:
